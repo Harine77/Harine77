@@ -1,8 +1,10 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4F8EF7,100:6DD5FA&height=160&section=header&text=Harine%20Bhaskaran&fontSize=42&fontColor=000000&animation=fadeIn&fontAlignY=38&desc=Final-Year%20B.Tech%20IT%20Student%20%7C%20SSN%20College%20of%20Engineering&descAlignY=58&descSize=16" />
-<div align="center">
+
+ <div align="center">
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harine-bhaskaran/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harine2310403@ssn.edu.in)
- 
+
 </div>
 <br>
 
@@ -40,7 +42,7 @@ I enjoy turning real-world problems into software solutions and love solving cod
 ![](https://streak-stats.demolab.com/?user=Harine77&theme=radical&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Harine77&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-### ✍️ Random Dev Quote
+### ✍️
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
