@@ -46,7 +46,11 @@ I enjoy turning real-world problems into software solutions and love solving cod
 
 ## 🧩 LeetCode Stats
 
-<!-- Add live LeetCode card once the public profile username is confirmed. -->
+<div align="center">
+  <a href="https://leetcode.com/u/harine_7/">
+    <img src="https://leetcard.jacoblin.cool/harine_7?theme=dark&amp;ext=heatmap" alt="Harine’s LeetCode statistics and submission heatmap" />
+  </a>
+</div>
 
 ### ✍️
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=jolly)
