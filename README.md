@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="assets/harine-terminal.svg" width="100%" alt="Harine Bhaskaran | Software Developer and AI &amp; ML Enthusiast" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.v2.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.v2.svg">
+    <img src="assets/banner-dark.v2.svg" width="100%" alt="Animated Harine developer profile">
+  </picture>
 </div>
 
  <div align="center">
